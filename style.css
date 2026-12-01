@@ -1,0 +1,66 @@
+:root {
+  --bg: #f7f1e6;
+  --ink: #22180f;
+  --muted: #6a5646;
+  --card: #fffaf2;
+  --line: #e0d3c2;
+  --accent: #6b1d3a;
+  --link: #7a2a1a;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Palatino Linotype", Palatino, "Iowan Old Style", "Noto Serif", serif;
+  line-height: 1.65;
+}
+a { color: var(--link); }
+.bar {
+  background: var(--accent);
+  color: #f7f1e6;
+  padding: 0.8rem 0;
+}
+.bar a { color: #f3d7c4; }
+.wrap { width: min(720px, calc(100% - 2rem)); margin: 0 auto; }
+.bar .wrap { display: flex; justify-content: space-between; gap: 1rem; align-items: baseline; flex-wrap: wrap; }
+.brand { color: #fff !important; text-decoration: none; font-weight: 700; letter-spacing: 0.02em; }
+h1 { font-size: 2rem; margin: 1.2rem 0 0.6rem; }
+h2 { font-size: 1.25rem; margin: 1.6rem 0 0.5rem; }
+.letters { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 1rem 0 1.6rem; }
+.letters a, .letters span {
+  display: inline-block;
+  min-width: 2rem;
+  text-align: center;
+  padding: 0.2rem 0.35rem;
+  border: 1px solid var(--line);
+  background: var(--card);
+  text-decoration: none;
+  color: var(--ink);
+  font-family: "Segoe UI", sans-serif;
+  font-size: 0.9rem;
+}
+.letters span { color: #b09a88; background: transparent; }
+.letters a:hover, .letters a[aria-current="page"] { border-color: var(--accent); color: var(--accent); }
+dl { margin: 0; }
+dt {
+  font-family: "Segoe UI", "Noto Sans", sans-serif;
+  font-weight: 700;
+  margin-top: 1.15rem;
+  font-size: 1.05rem;
+}
+dd { margin: 0.25rem 0 0 0; }
+.foot {
+  margin: 2.4rem 0 0;
+  padding: 1rem 0 2rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+.crumb { font-family: "Segoe UI", sans-serif; font-size: 0.88rem; color: var(--muted); margin: 1.1rem 0 0; }
+.bigletter {
+  font-size: 4rem;
+  line-height: 1;
+  color: var(--accent);
+  margin: 0.4rem 0 0.6rem;
+}
